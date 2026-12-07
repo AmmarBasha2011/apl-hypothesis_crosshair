@@ -2,7 +2,7 @@
   "name": "hypothesis_crosshair",
   "package": "hypothesis-crosshair",
   "version": "1.0.0",
-  "title": "مكتبة hypothesis_crosshair — مكتبة hypothesis_crosshair_provider للغة APL للغة APL",
+  "title": "مكتبة hypothesis_crosshair للغة APL",
   "description": "مكتبة hypothesis_crosshair_provider للغة APL. كلمات عربية للغة APL تلف حزمة hypothesis_crosshair_provider.",
   "entry": "hypothesis_crosshair_funcs.py",
   "license": "PSF-2.0",
