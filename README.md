@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة hypothesis_crosshair للغة APL
 
 مكتبة hypothesis_crosshair_provider للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hypothesis_crosshair_provider`.
